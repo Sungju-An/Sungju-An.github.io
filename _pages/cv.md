@@ -30,18 +30,27 @@ Project Experience
 
 Publications, Presentations & Awards
 ======
-* **Feb. 2026** — Korea Robotics Society Fall Conference
+* **Dec. 2026** — Scientific Reports (first author)
+  * [FDMA-Net: Four-directional Mamba alignment for tiny object detection in visible and thermal imagery](https://doi.org/10.1038/s41598-026-82501-x)
+* **Nov. 2026** — KIMST Autumn Conference (oral presentation)
+  * Cross-Modal Feature Alignment for RGBT Tiny Object Detection via Four-Directional Mamba Displacement Estimation
+  * Co-authored a second paper on cross-modal and scale relationships in Mamba-based RGBT tiny-object detection.
+* **Jun. 2026** — KIMST Annual Conference
+  * Co-authored three papers on RGB–thermal knowledge distillation, lightweight YOLOX with SPD-Conv, and synthetic-data evaluation for object detection.
+  * Gave the SPD-Conv YOLOX oral presentation as a substitute presenter, as documented by [VIP-LAB News](https://sites.google.com/view/vip-lab/news).
+* **Feb. 2026** — Korea Robotics Conference (KRoC; poster presentation)
   * Objectness Mask-Guided Patch-Based RGB-Thermal Domain Adaptive Object Detection
 * **May 2025** — KSAE Spring Conference
-  * MPL Cross-Domain Semi-Supervised Learning for Thermal Image Object Detection
+  * MPL Cross-Domain Semi-Supervised Learning for Thermal Image Object Detection (poster presentation)
+  * Study on Implementing a Thermal Object Detection Model Based on Edge Devices (co-author)
 * **Apr. 2025** — Korean Institute of Intelligent Systems Spring Conference
-  * Study on Edge-Device Implementation of a Thermal Object Detection Model for Nighttime Autonomous Driving
+  * Study on Edge-Device Implementation of a Thermal Object Detection Model for Nighttime Autonomous Driving (co-author)
 * **Nov. 2024** — Korean Institute of Intelligent Systems Fall Conference
   * Thermal Image-Based Object Detection and Optimization on an Edge AI Board for Autonomous Driving
 * **Jan. 2024** — ICGHIT 2024, Vietnam
   * Development of Driving Lane Prediction Algorithm Utilizing Adaptive ROI Based on Object
-* **Sep. 2023** — Korean Society of Software Assessment and Valuation, KCI Journal
-  * Lane Recognition Algorithm Using Object-Based Adaptive Region of Interest
+* **Sep. 2023** — Journal of Software Forensics (KCI, first author)
+  * [Development of Driving Lane Prediction Algorithm Utilizing Adaptive ROI based on Object](https://doi.org/10.29056/jsav.2023.09.09)
 * **Aug. 2023** — Korean Institute of Information and Communication Facilities Engineering Summer Conference
   * **Best Paper Award** — Path Tracking of an Autonomous Driving Platform Using the Adaptive Pure-Pursuit Algorithm
 * **Nov. 2022** — IEIE Fall Conference
@@ -49,9 +58,12 @@ Publications, Presentations & Awards
 * **Aug. 2022** — Korean Institute of Information and Communication Facilities Engineering Summer Conference
   * Development of a Driving Lane Prediction Algorithm in Areas Where Lane Recognition Is Unavailable
 
+[Publications]({{ "/publications/" | relative_url }}) · [Talks and presentations]({{ "/talks/" | relative_url }})
+
 Activities
 ======
-* 2025 — Hyundai Autonomous Driving Challenge participant
+* Nov. 2026 — Attended the KSAE joint workshop on autonomous driving electronics and converged software and AI.
+* 2025 Hyundai Motor Group Autonomous Driving Challenge — Member of team 빕둥이. Passed the first round in Oct. 2024.
 * 2023 — KASA University Creative Mobility Competition, Unmanned Mobility Division — Team Leader
 * 2021 — KAIDA Student Maintenance Technology Competition participant
 * 2020 — KSAE Student Formula Vehicle Competition, Formula Division participant
